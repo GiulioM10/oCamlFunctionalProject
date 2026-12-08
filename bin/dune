@@ -1,0 +1,3 @@
+(executable
+ (name gm_lang)
+ (libraries interpreter_lib))
