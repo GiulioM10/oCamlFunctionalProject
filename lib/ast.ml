@@ -6,8 +6,4 @@ type expr =
   | Mul of expr * expr
   | Div of expr * expr
 
-type instruction =
-  | Assignment of string * expr
-  | Expression of expr
-
-
+type instruction = Assignment of string * expr | Expression of expr

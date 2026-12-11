@@ -19,5 +19,6 @@ let rec repl_loop env =
   | Some user_expr when user_expr = "" -> repl_loop env
   | Some user_expr ->
       let new_env, message = evaluate_line env user_expr in
-      print_endline message; repl_loop new_env
+      print_endline message;
+      repl_loop new_env
   | None -> print_endline "\nQuitting REPL..."
